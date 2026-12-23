@@ -38,3 +38,7 @@ public class Ejemplo01 {
     }
     
 }
+
+/* En un arrreglo bidemensinal cuando yo utilizo el .length me va dar el número 
+de filas.
+*/
